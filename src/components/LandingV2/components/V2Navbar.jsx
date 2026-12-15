@@ -32,7 +32,7 @@ function V2Navbar() {
           <span className="font-display text-[1.65rem] font-semibold tracking-wide text-ink-950">
             Glow <span className="text-signal-500 italic">&amp;</span> Shine
           </span>
-          <span className="mt-1 text-[9px] font-semibold tracking-[0.5em] text-ink-500 uppercase">Men's grooming</span>
+          <span className="mt-0.5 text-[12px] font-medium tracking-[0.04em] text-ink-500">Men's grooming</span>
         </a>
 
         <ul className="hidden items-center gap-9 lg:flex">
@@ -40,7 +40,7 @@ function V2Navbar() {
             <li key={l.id}>
               <a
                 href={`#${l.id}`}
-                className="relative text-[12px] font-semibold tracking-[0.16em] text-ink-700 uppercase transition-colors after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-signal-500 after:transition-transform hover:text-ink-950 hover:after:scale-x-100"
+                className="relative text-[15px] font-medium text-ink-700 transition-colors after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-signal-500 after:transition-transform hover:text-ink-950 hover:after:scale-x-100"
               >
                 {l.label}
               </a>
@@ -50,7 +50,7 @@ function V2Navbar() {
 
         <a
           href={`#${SECTION_IDS.booking}`}
-          className="bg-ink-950 px-5 py-3 text-[11px] font-bold tracking-[0.18em] text-white uppercase transition-colors hover:bg-signal-500"
+          className="bg-ink-950 px-5 py-3 text-[14px] font-semibold text-white transition-colors hover:bg-signal-500"
         >
           Book a chair
         </a>

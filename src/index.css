@@ -341,3 +341,53 @@ html.v2 ::selection { background: var(--color-signal-500); color: #fff; }
 }
 .kit-tool.is-in { scale: 0.34; rotate: 0deg; opacity: 1; }
 .kit-tool.is-out { translate: -50% -50%; scale: 1; rotate: 0deg; opacity: 1; }
+
+/* ==========================================================================
+   VERSION 3 — "Warm Sand" (Glow & Shine, unisex studio)
+   Sand page, deep olive ink, one accent: terracotta clay. Same type as V1/V2.
+   ========================================================================== */
+@theme {
+  --color-sand-50: #ffffff; /* cards */
+  --color-sand-100: #ffffff; /* PAGE background (white) */
+  --color-sand-200: #f4f1ec; /* alternate sections, wells */
+  --color-sand-300: #e4ded5; /* hairlines */
+  --color-olive-950: #22251b; /* headings, primary buttons */
+  --color-olive-800: #3a3f2f; /* body text */
+  --color-olive-600: #6b705c; /* muted text */
+  --color-clay-500: #c0501c; /* PRIMARY + accent (dark orange) */
+  --color-clay-600: #9e3f14;
+}
+html.v3 {
+  background: var(--color-sand-100);
+  color: var(--color-olive-950);
+}
+html.v3 ::selection { background: var(--color-clay-500); color: #fff; }
+
+/* Style Dial: tick marks round the ring. */
+/* Photobooth hero: two strips loop, hers up and his down. Each track holds
+   its photos twice, so moving it by half its height is seamless. */
+@keyframes booth-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@keyframes booth-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+.booth-up { animation: booth-up 46s linear infinite; }
+.booth-down { animation: booth-down 46s linear infinite; }
+.booth:hover .booth-up, .booth:hover .booth-down, .booth:focus-within .booth-up, .booth:focus-within .booth-down { animation-play-state: paused; }
+.booth-fade {
+  -webkit-mask: linear-gradient(transparent, #000 9%, #000 91%, transparent);
+  mask: linear-gradient(transparent, #000 9%, #000 91%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .booth-up, .booth-down { animation: none; }
+}
+@keyframes v3-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.v3-in { animation: v3-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .v3-in { animation: none !important; }
+}
+
+/* V3 Before/After: the ring round the active circle fills over 3 s; the
+   end of the animation moves to the next transformation. */
+@keyframes ba-ring { from { stroke-dashoffset: 188.5; } to { stroke-dashoffset: 0; } }
+.ba-ring { animation-name: ba-ring; animation-timing-function: linear; animation-fill-mode: forwards; }

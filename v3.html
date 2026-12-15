@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="v3">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Glow & Shine Unisex Studio: haircuts, colour, keratin, beard and skin care for women and men, in one warm studio." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Glow &amp; Shine | Unisex Hair, Beard &amp; Skin Studio</title>
+    <!-- V3 fonts used above the fold, fetched with the page so the first
+         paint already uses them. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/cormorant/files/cormorant-latin-wght-normal.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/cormorant/files/cormorant-latin-wght-italic.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/jost/files/jost-latin-wght-normal.woff2" />
+    <!-- First photo on the photobooth strip. Keep srcset/sizes in step with
+         LandingV3/constants/heroContent.js -->
+    <link
+      rel="preload"
+      as="image"
+      href="/v3/hero/bob-640.webp"
+      imagesrcset="/v3/hero/bob-400.webp 400w, /v3/hero/bob-640.webp 640w"
+      imagesizes="(max-width: 1023px) 42vw, 230px"
+      fetchpriority="high"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/mainV3.jsx"></script>
+  </body>
+</html>

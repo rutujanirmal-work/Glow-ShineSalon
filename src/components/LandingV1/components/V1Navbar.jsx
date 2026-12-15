@@ -32,7 +32,7 @@ function V1Navbar() {
           <span className="font-display text-[1.65rem] font-semibold tracking-wide text-cream-50">
             Glow <span className="text-foil italic">&amp;</span> Shine
           </span>
-          <span className="mt-1 text-[9px] tracking-[0.55em] text-gold-300 uppercase">Salon · For Her</span>
+          <span className="mt-0.5 text-[12px] tracking-[0.04em] text-gold-300">Salon · For her</span>
         </a>
 
         <ul className="hidden items-center gap-9 lg:flex">
@@ -40,7 +40,7 @@ function V1Navbar() {
             <li key={l.id}>
               <a
                 href={`#${l.id}`}
-                className="text-[13px] tracking-[0.12em] text-cream-300 uppercase transition-colors hover:text-gold-300"
+                className="text-[15px] text-cream-300 transition-colors hover:text-gold-300"
               >
                 {l.label}
               </a>
@@ -50,7 +50,7 @@ function V1Navbar() {
 
         <a
           href={`#${SECTION_IDS.booking}`}
-          className="rounded-full border border-gold-400/70 px-5 py-2.5 text-[12px] font-medium tracking-[0.14em] text-gold-100 uppercase transition-colors hover:bg-gold-400 hover:text-noir-950"
+          className="rounded-full border border-gold-400/70 px-5 py-2.5 text-[14px] font-medium text-gold-100 transition-colors hover:bg-gold-400 hover:text-noir-950"
         >
           Book now
         </a>
